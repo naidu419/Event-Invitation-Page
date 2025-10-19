@@ -1,0 +1,77 @@
+`<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event invitation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            background: linear-gradient(to right, rgb(210, 100, 118), rgb(12, 218, 218));
+            color: rgb(28, 26, 26);
+        }
+        .sow {  
+            padding: 40px;
+        }
+        h1 {
+            color: rgb(17, 17, 16);
+            font-size: 3rem;
+        }
+        .Details {  
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            width: 80%;
+            max-width: 500px;
+            box-shadow: 0 4px 10px rgb(25, 15, 15);
+        }
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;  
+        }
+        .Yes { background: rgb(15, 160, 15); color: white; }
+        .no { background: rgb(172, 94, 94); color: white; }
+        .maybe { background: yellowgreen; color: white; }
+
+        button:hover {  
+            opacity: 0.8;
+        }
+        #response {
+            margin-top: 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="sow">  
+        <h1>You're Invited 🎉</h1>
+        <div class="Details">  
+            <p><strong>Event:</strong> Marriage Celebrations</p>
+            <p><strong>Date:</strong> 21st August 2031</p>
+            <p><strong>Time:</strong> 7:30 pm</p>
+            <p><strong>Venue:</strong> Vengamamba Function Hall Narravada</p>
+        </div>
+        <h2>Will you attend?</h2>
+        <button class="Yes" onclick="reply('Yes 🎊 We can’t wait to see you!')">Yes</button>
+        <button class="no" onclick="reply('Sorry to miss you 😔')">No</button>
+        <button class="maybe" onclick="reply('Maybe 🤔 Please confirm soon!')">Maybe</button>
+
+        <p id="response"></p>  
+    </div>
+    <script>
+        function reply(message) {
+            document.getElementById("response").innerText = message;  
+        }
+    </script>
+</body>
+</html>
